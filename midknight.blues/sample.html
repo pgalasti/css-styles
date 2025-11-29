@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Midknight Blues - Style Preview</title>
+    <link rel="stylesheet" href="midknight.blue.css">
+    <style>
+        .preview-section {
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .color-swatch {
+            height: 100px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-bar glass-panel" style="margin: 0; border-radius: 0; border-left: none; border-right: none; border-top: none;">
+        <div class="nav-logo">
+            Midknight<span style="color: var(--color-text-main)">.blues</span>
+            <div class="nav-logo-sub">Style System Preview</div>
+        </div>
+        <div class="nav-links">
+            <a href="#">Typography</a>
+            <a href="#">Colors</a>
+            <a href="#">Components</a>
+        </div>
+        <button class="btn btn-primary">Download</button>
+    </div>
+
+    <div class="container">
+        <!-- Typography -->
+        <section class="preview-section">
+            <h2>Typography</h2>
+            <div style="margin-top: 1rem;">
+                <h1>Heading 1 - The quick brown fox</h1>
+                <h2>Heading 2 - Jumps over the lazy dog</h2>
+                <h3>Heading 3 - Midknight Blues Theme</h3>
+                <p>Body text - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p class="text-muted" style="color: var(--color-text-muted)">Muted text - Secondary information and captions.</p>
+                <a href="#">This is a link</a>
+            </div>
+        </section>
+
+        <!-- Colors -->
+        <section class="preview-section">
+            <h2>Color Palette</h2>
+            <div class="preview-grid">
+                <div class="color-swatch" style="background: var(--color-primary); color: var(--color-bg-dark)">Primary</div>
+                <div class="color-swatch" style="background: var(--color-secondary); color: var(--color-bg-dark)">Secondary</div>
+                <div class="color-swatch" style="background: var(--color-accent); color: var(--color-bg-dark)">Accent</div>
+                <div class="color-swatch" style="background: var(--color-bg-card); border: 1px solid var(--color-border)">Card BG</div>
+                <div class="color-swatch" style="background: var(--color-bg-dark); border: 1px solid var(--color-border)">Dark BG</div>
+            </div>
+        </section>
+
+        <!-- Buttons -->
+        <section class="preview-section">
+            <h2>Buttons</h2>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+                <button class="btn btn-primary">Primary Button</button>
+                <button class="btn btn-outline">Outline Button</button>
+                <button class="btn btn-primary" style="opacity: 0.7; cursor: not-allowed;">Disabled</button>
+            </div>
+        </section>
+
+        <!-- Cards & Glassmorphism -->
+        <section class="preview-section">
+            <h2>Cards & Panels</h2>
+            <div class="preview-grid">
+                <!-- Standard Card -->
+                <div class="glass-panel" style="padding: 1.5rem;">
+                    <h3>Glass Panel</h3>
+                    <p style="margin-top: 0.5rem; color: var(--color-text-muted)">
+                        This panel uses the .glass-panel class with backdrop blur and subtle borders.
+                    </p>
+                </div>
+
+                <!-- Driver Card Example -->
+                <div class="driver-card">
+                    <div>
+                        <div class="driver-name">Driver Card</div>
+                        <div class="driver-location">
+                            <span>📍</span> Downtown Area
+                        </div>
+                    </div>
+                    <div class="driver-status-container">
+                        <span class="driver-status-badge driver-status-available">Available</span>
+                    </div>
+                </div>
+
+                <!-- Selected Card -->
+                <div class="driver-card selected">
+                    <div>
+                        <div class="driver-name">Selected State</div>
+                        <div class="driver-location">
+                            <span>📍</span> Airport Zone
+                        </div>
+                    </div>
+                    <div class="driver-status-container">
+                        <span class="driver-status-badge driver-status-busy">Busy</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animations -->
+        <section class="preview-section">
+            <h2>Animations</h2>
+            <div class="preview-grid">
+                <div class="glass-panel animate-float" style="padding: 2rem; text-align: center;">
+                    Floating Element
+                </div>
+                <div class="glass-panel animate-fade-in" style="padding: 2rem; text-align: center;">
+                    Fade In Element
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer style="text-align: center; padding: 4rem 0; color: var(--color-text-muted)">
+        <p>Midknight Blues Design System</p>
+    </footer>
+</body>
+</html>
